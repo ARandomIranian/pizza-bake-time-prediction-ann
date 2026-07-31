@@ -79,6 +79,6 @@ Predicted bake time: XX.XX minutes
 
 This project uses a synthetically generated dataset created with NumPy for educational purposes.
 
-## 👤 Author
+## Example of output:
+<img width="1846" height="904" alt="outputofpizza" src="https://github.com/user-attachments/assets/4849515e-9942-4262-9465-ce14e0c5a5cc" />
 
-Camellia
